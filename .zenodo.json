@@ -1,5 +1,5 @@
 {
-  "title": "egfr-qsar-yshrene naidoo",
+  "title": "egfr-qsar-yshrene-naidoo",
   "upload_type": "software",
   "description": "A QSAR model predicting pIC50 from molecular structure, built during the CADD bootcamp run by The Insilico Lab. Trained on 5568 compounds; scaffold-split R2 0.326.",
   "creators": [
