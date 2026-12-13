@@ -1,4 +1,4 @@
-# egfr-qsar-yshrene naidoo
+# egfr-qsar-yshrene-naidoo
 
 I built this model during the computer-aided drug design bootcamp run by The
 Insilico Lab. It predicts pIC50 from the structure of a molecule.
